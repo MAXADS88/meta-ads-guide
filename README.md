@@ -38,7 +38,7 @@
 | 平台 | 账号 |
 | --- | --- |
 | 知乎 | [大黑茄子](https://www.zhihu.com/people/62-12-52-31/posts) |
-| B站 | [大黑茄子](https://space.bilibili.com/3494354490493424) |
+| B站 | [大黑茄子Meta广告](https://space.bilibili.com/3494354490493424) |
 | X | [@nasu_ads](https://x.com/nasu_ads) |
 | GitHub | [MAXADS88](https://github.com/MAXADS88) |
 
