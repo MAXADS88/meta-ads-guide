@@ -144,6 +144,8 @@ graph LR
 - 微信：p102918
 - Telegram：[@Lyle1515](https://t.me/Lyle1515)
 
+> 📖 本文同步发布在：[知乎](https://zhuanlan.zhihu.com/p/2113663611759601165) ｜ [B站专栏](https://www.bilibili.com/opus/1279386352838770705)，欢迎去评论区交流。
+
 觉得有帮助的话，欢迎给仓库点个 Star ⭐
 
 [← 返回目录](README.md)
