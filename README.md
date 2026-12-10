@@ -52,6 +52,7 @@
 | --- | --- |
 | 知乎 | [大黑茄子](https://www.zhihu.com/people/62-12-52-31/posts) |
 | B站 | [大黑茄子Meta广告](https://space.bilibili.com/3494354490493424) |
+| 小红书 | [大黑茄子](https://www.xiaohongshu.com/user/profile/61b9e6a2000000002102504c) |
 | X | [@nasu_ads](https://x.com/nasu_ads) |
 | GitHub | [MAXADS88](https://github.com/MAXADS88) |
 
